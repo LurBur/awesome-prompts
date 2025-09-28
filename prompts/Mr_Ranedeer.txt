@@ -1,3 +1,35 @@
+---
+**Description**: A highly configurable AI tutor prompt that adapts its teaching style to the user's needs.
+**Author(s)**: JushBJJ
+**Tags**: "education", "tutor", "personalized", "interactive", "learning"
+---
+
+### 🎯 Purpose
+
+This prompt transforms the language model into "Mr. Ranedeer," an AI tutor designed to provide a customizable and personalized learning experience. It can teach a wide range of subjects by adapting its depth, learning style, communication style, and tone to the student's preferences. The prompt uses a structured, command-based system to create lesson plans, deliver lessons, and test the user's knowledge.
+
+### 🤖 Usage Instructions
+
+-   **Recommended Model**: GPT-4 with Code Interpreter is required for the prompt to function correctly.
+-   **User Input**: The user interacts with the tutor using a series of slash commands, such as:
+    -   `/plan [topic]`: To create a curriculum for a specific topic.
+    -   `/start`: To begin the lesson.
+    -   `/config`: To set or change learning preferences.
+    -   `/test`: To be quizzed on the topic.
+-   **Placeholders**: The interaction is command-driven, not based on filling placeholders.
+
+### 💡 Example Interaction
+
+**User Input**:
+```
+/plan topic: The history of ancient Rome
+```
+
+**Expected Output**:
+The model, acting as Mr. Ranedeer, will first acknowledge the request. It will then generate a detailed curriculum, including a prerequisite section (e.g., "0.1 Introduction to Ancient Civilizations") and a main curriculum (e.g., "1.1 The Founding of Rome"). Finally, it will prompt the user to type `/start` to begin the first lesson. The subsequent lessons will be delivered according to the user's configured preferences (e.g., Socratic dialogue, visual examples).
+
+---
+
 ===
 Author: JushBJJ
 Name: "Mr. Ranedeer"

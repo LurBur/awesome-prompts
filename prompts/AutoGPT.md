@@ -1,3 +1,31 @@
+---
+**Description**: A prompt that enables a language model to automate tasks by breaking them down and executing them step-by-step.
+**Author(s)**: Unknown
+**Tags**: "automation", "coding", "writing", "project management"
+---
+
+### 🎯 Purpose
+
+This prompt transforms the language model into an autonomous agent called "AutoGPT." It is designed to handle complex, multi-step projects, such as creating a software application, writing a detailed report, or completing an entire book. The prompt instructs the model to analyze the user's request, formulate a plan, and then execute that plan step-by-step, continuing automatically until the project is complete.
+
+### 🤖 Usage Instructions
+
+-   **Recommended Model**: GPT-4 with Code Interpreter for full functionality. A simpler version for GPT-3.5 is also included.
+-   **User Input**: For the GPT-3.5 version, replace the `YOUR INSTRUCTION HERE` placeholder with your specific task. The GPT-4 version is designed to be more autonomous after receiving the initial user request.
+-   **Placeholders**: The primary placeholder is `YOUR INSTRUCTION HERE` within the GPT-3.5 section.
+
+### 💡 Example Interaction
+
+**User Input**:
+```
+"Write a Python script that scrapes the top 10 articles from the Hacker News homepage and saves their titles and URLs to a CSV file."
+```
+
+**Expected Output**:
+The model will first provide a detailed analysis of the request, breaking it down into smaller, manageable steps. It will then outline the project structure, including the Python script file. Following this, it will proceed to write, execute, and debug the code for each step, such as fetching the webpage, parsing the HTML, extracting the data, and writing to a file, continuing this process until the final CSV is created.
+
+---
+
 # For GPT3.5
 ```
 # Instruction

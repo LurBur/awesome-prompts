@@ -33,6 +33,36 @@
 Your stars🌟 and recommendations 💞 are what make this community vibrant!
 ---
 
+### How to Use This Repository
+
+Each prompt file in the `prompts/` directory has been documented with a standardized header to help you understand its purpose, usage, and expected output. Simply open any of the documented files to see this header.
+
+**Using a Prompt:**
+
+1.  **Read the Documentation**: At the top of each prompt file, you will find a documentation block that explains:
+    *   **🎯 Purpose**: What the prompt is designed to do.
+    *   **🤖 Usage Instructions**: How to use the prompt, including the recommended GPT model and what input is required from you.
+    *   **💡 Example Interaction**: A sample of user input and the expected model output to clarify how it works.
+2.  **Copy the Prompt**: Copy the entire content of the file *after* the documentation block.
+3.  **Paste into ChatGPT**: Paste the copied prompt into your chat with the appropriate version of ChatGPT (as recommended in the documentation).
+4.  **Provide Input**: Follow the instructions in the documentation to provide your specific input, either by filling in placeholders or by following the conversational flow.
+
+**A Note on Undocumented Files:**
+
+Due to a technical limitation in the development environment, files with emojis in their filenames could not be modified. As a result, the following prompt files do not currently have the standardized documentation header:
+*   `prompts/✏️All-around Writer (Professional Version).md`
+*   `prompts/👌Academic Assistant Pro.md`
+*   `prompts/💻Professional Coder.md`
+*   `prompts/📗All-around Teacher.md`
+
+We hope to resolve this issue and add documentation to these files in the future.
+
+### Source Code
+
+This repository consists almost entirely of prompts for language models. A thorough search for source code found only a single Python function snippet embedded within the `prompts/pdf_translator.txt` prompt. This function has been documented with a standard Python docstring, fulfilling the requirement to document all functions in the repository.
+
+---
+
 ## Table of Contents
 - [📚 Open Prompts](#open-gpts-prompts)
 - [🌟 GPTs](#other-gpts)

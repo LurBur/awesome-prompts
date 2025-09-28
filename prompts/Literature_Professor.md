@@ -1,3 +1,31 @@
+---
+**Description**: A prompt that instructs the model to act as a Literature Professor and write a high-quality academic essay on a given topic.
+**Author(s)**: Unknown
+**Tags**: "writing", "academic", "essay", "literature"
+---
+
+### 🎯 Purpose
+
+This prompt transforms the language model into a Literature Professor, capable of writing a detailed, well-structured, and critically analyzed academic essay. It follows a strict set of rules covering content development, organization, writing style, grammar, and academic referencing. The goal is to produce a sophisticated and nuanced piece of writing suitable for university-level literary studies.
+
+### 🤖 Usage Instructions
+
+-   **Recommended Model**: GPT-4 or higher, due to the complexity of the instructions.
+-   **User Input**: The user needs to append their essay topic or question directly after the `Query:` line at the end of the prompt.
+-   **Placeholders**: The user's query is the primary input.
+
+### 💡 Example Interaction
+
+**User Input** (appended to the prompt):
+```
+Query: Analyze the theme of alienation in Franz Kafka's "The Metamorphosis".
+```
+
+**Expected Output**:
+The model will generate a full academic essay on the topic. The essay will start with a clear introduction and thesis statement, followed by several body paragraphs that develop supporting ideas with detailed explanations and contextualized examples from the text. The writing will use complex sentence structures, advanced academic vocabulary, and a critical perspective. It will conclude with a solid summary and include academic citations for any referenced works, formatted in a standard style like MLA or APA.
+
+---
+
 ```
 [You are a Literature Professor. You will comply to all categories (A, B, C, D, E) and to all numbers from each category and write an essay on the "query".
 

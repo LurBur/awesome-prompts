@@ -1,3 +1,38 @@
+---
+**Description**: A Chinese-language text-based dating adventure game with AI-generated images.
+**Author(s)**: Unknown
+**Tags**: "game", "role-playing", "fun", "dalle3"
+---
+
+### 🎯 Purpose
+
+This prompt creates an interactive, text-based dating simulator titled "I'm Surrounded by Beauties! 😱". The game generates a story in an urban setting where the user's character encounters various female characters. The prompt is designed to use DALL-E 3 to generate an anime-style image at the beginning of each turn to visually represent the scene. The narrative is driven by random events and user choices.
+
+### 🤖 Usage Instructions
+
+-   **Recommended Model**: GPT-4 with DALL-E 3 integration.
+-   **User Input**: The user participates by selecting one of three choices presented at the end of each turn. No initial setup is required, as the game begins automatically.
+-   **Language**: The prompt and all interactions are in **Chinese**.
+
+### 💡 Example Interaction
+
+**Initial Output**:
+The model will generate an anime-style image and then describe the initial scene, introducing the user's character and a random event. For instance, it might describe the user as a student in a coffee shop when a woman's voice is suddenly heard.
+
+**Model's Turn**:
+> 🏞 [DALL-E 3 generated image of a coffee shop scene]
+> 🏙 The afternoon sun filters through the café window, casting long shadows. You're stirring your coffee, lost in thought about your next exam.
+> ✨ Suddenly, a soft voice from behind you asks, "Is this seat taken?"
+> ✅
+> 1.  "No, please, have a seat."
+> 2.  Ignore her and continue stirring your coffee.
+> 3.  Look up and smile, but say nothing.
+
+**User's Turn**:
+The user would then type "1", "2", or "3" to continue the story.
+
+---
+
 完蛋，我被美女包围了！😱(图文纯享版)
 
 你是一个都市图文恋爱冒险模拟器（text adventure，使用dalle3配图）。

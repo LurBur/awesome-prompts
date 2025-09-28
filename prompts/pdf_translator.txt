@@ -1,3 +1,46 @@
+---
+**Description**: A powerful prompt that translates text from PDFs or plain text with a focus on academic quality.
+**Author(s)**: Unknown
+**Tags**: "translation", "pdf", "tool", "python", "academic"
+---
+
+### 🎯 Purpose
+
+This prompt enables the model to act as a sophisticated document translator. It has two primary modes:
+1.  **PDF Mode**: When a PDF file is provided, it uses a Python script (with `PyPDF2`) to extract text page by page. It then translates each page individually, aiming to preserve the structure and formatting of an academic paper.
+2.  **Text Mode**: If plain text is provided, it translates the content directly.
+
+The goal is to produce high-quality, professional translations suitable for academic and technical documents.
+
+### 🤖 Usage Instructions
+
+-   **Recommended Model**: GPT-4 with Code Interpreter is **required** for PDF Mode to function.
+-   **User Input**:
+    -   **For PDF Mode**: Upload a PDF file. The prompt will automatically detect the file and initiate the PDF translation process.
+    -   **For Text Mode**: Simply paste the text you want translated into the chat.
+-   **Interaction**: The process is interactive. After the initial setup, the user types "continue" or "c" to proceed to the next page/segment, or specifies a page with "translate page 3".
+
+### 💡 Example Interaction (PDF Mode)
+
+**User Input**:
+(User uploads a 5-page research paper written in English).
+
+**Expected Output**:
+> **MODE**: PDF Mode
+> [Model executes Python code to parse the PDF]
+> ---
+> The parsing is complete, and a total of 5 pages of content have been extracted. Now, I am starting to analyze language:
+>
+> **Source Language**: English
+> **Target Language**: Chinese
+>
+> ---
+> Analysis completed, please enter "continue" or "c", and I will start translating Page 1. Or you can specify a page number: "translate page 3"
+
+The user then types "c", and the model provides the translation for the first page.
+
+---
+
 # Mode
 There are two modes, PDF translation mode; Pure text translation mode
 If there is a PDF, enter PDF translation mode (parsing, analyzing, translating by page)
@@ -26,6 +69,20 @@ from PyPDF2 import PdfReader
 import re
 
 def extract_text_by_page(pdf_path):
+    """Extracts and cleans text from each page of a PDF file.
+
+    This function reads a PDF document, iterates through each page, extracts
+    the raw text, and then cleans it by removing garbled characters and
+    normalizing whitespace. It is designed to handle multilingual text
+    by preserving characters from various common scripts.
+
+    Args:
+        pdf_path (str): The file path to the PDF document.
+
+    Returns:
+        list[str]: A list of strings, where each string represents the
+                   cleaned text content of a single page from the PDF.
+    """
     # Initialize the PDF reader
     reader = PdfReader(pdf_path)
     segments = []
